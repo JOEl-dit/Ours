@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mekhethia Restaurant</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            color: #333;
+        }
+
+        marquee {
+            background-color: #ff5733;
+            color: white;
+            padding: 10px;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #d35400;
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            margin: 15px;
+            width: 250px;
+            text-align: center;
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+
+        .menu-item:hover {
+            transform: scale(1.05);
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .menu-item h3 {
+            margin: 10px 0;
+            color: #e67e22;
+        }
+
+        .contact {
+            background: #f39c12;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .contact p {
+            margin: 5px 0;
+        }
+
+        footer {
+            background: #d35400;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <marquee behavior="scroll" direction="left">🍽 Welcome to Mekhethia Restaurant - Delicious Meals, Free Delivery 🍽</marquee>
+
+    <header>
+        <h1>Mekhethia Restaurant</h1>
+        <p>All types of food: Italian, Hindu, Chinese & more!</p>
+    </header>
+
+    <section class="menu">
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1601924582971-df0f9c1f1c4b" alt="Italian Food">
+            <h3>Italian Pasta</h3>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Indian Food">
+            <h3>Indian Curry</h3>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb36" alt="Chinese Food">
+            <h3>Chinese Noodles</h3>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1601315489990-e715ed9c9db8" alt="Dessert">
+            <h3>Special Desserts</h3>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <p>📍 Location: Masaka</p>
+        <p>📞 Phone/WhatsApp: 0795460786</p>
+        <p>📧 Email: mekhethiarestaurant@gmail.com</p>
+        <p>🚚 Free Delivery Available!</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Mekhethia Restaurant | All Rights Reserved
+    </footer>
+
+</body>
+</html>
